@@ -29,7 +29,7 @@ ORDER BY p.product_id;
 
 **Результат виконання:**
 
-![alt text](image-55.png)
+![alt text](2/image-55.png)
 
 ![alt text](image-56.png)
 
