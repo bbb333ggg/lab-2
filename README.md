@@ -31,7 +31,7 @@ ORDER BY p.product_id;
 
 ![alt text](2/image-55.png)
 
-![alt text](image-56.png)
+![alt text](2/image-56.png)
 
 
 **Пояснення:** INNER JOIN повертає лише ті товари, для яких знайдено відповідну категорію у categories і постачальника у suppliers. Записи без зв'язків у цих таблицях у вибірку не потраплять.
@@ -55,11 +55,11 @@ ORDER BY c.customer_id, o.order_date;
 
 **Результат виконання:**
 
-![alt text](image-57.png)
+![alt text](2/image-57.png)
 
-![alt text](image-58.png)
+![alt text](2/image-58.png)
 
-![alt text](image-59.png)
+![alt text](2/image-59.png)
 
 
 **Пояснення:** LEFT JOIN зберігає всіх 15 клієнтів з таблиці customers незалежно від того, чи оформлювали вони замовлення. Якщо замовлень немає, поля з таблиці orders підставляються як NULL.  
@@ -89,11 +89,11 @@ ORDER BY o.order_id, p.product_id;
 
 **Результат виконання:**
 
-![alt text](image-60.png)
+![alt text](2/image-60.png)
 
-![alt text](image-61.png)
+![alt text](2/image-61.png)
 
-![alt text](image-62.png)
+![alt text](2/image-62.png)
 
 
 #### 2. Агрегатні функції
@@ -113,7 +113,7 @@ WHERE discontinued = false;
 
 **Результат виконання:**
 
-![alt text](image-63.png)
+![alt text](2/image-63.png)
 
 **Завдання 2.2:** Створити запити з GROUP BY для групування даних за різними критеріями
 
@@ -133,7 +133,7 @@ ORDER BY avg_price DESC NULLS LAST;
 
 **Результат виконання:**
 
-![alt text](image-64.png)
+![alt text](2/image-64.png)
 
 **Завдання 2.3:** Застосувати HAVING для фільтрації груп за умовами
 
@@ -151,7 +151,7 @@ ORDER BY orders_count DESC;
 
 **Результат виконання:**
 
-![alt text](image-65.png)
+![alt text](2/image-65.png)
 
 
 
@@ -175,7 +175,7 @@ ORDER BY unit_price DESC;
 
 **Результат виконання:**
 
-![alt text](image-66.png)
+![alt text](2/image-66.png)
 
 **Завдання 3.2:** Використати підзапит у розділі SELECT для додавання обчислювальних полів
 
@@ -195,9 +195,9 @@ ORDER BY total_quantity_ordered DESC, p.product_id;
 
 **Результат виконання:**
 
-![alt text](image-67.png)
+![alt text](2/image-67.png)
 
-![alt text](image-68.png)
+![alt text](2/image-68.png)
 
 **Завдання 3.3:** Реалізувати запит з використанням операторів IN та EXISTS
 
@@ -234,7 +234,7 @@ ORDER BY e.employee_id;
 
 **Результат виконання:**
 
-![alt text](image-69.png)
+![alt text](2/image-69.png)
 
 
 
@@ -272,9 +272,9 @@ ORDER BY r.region_id NULLS LAST, s.supplier_id NULLS LAST;
 
 **Результат виконання:**
 
-![alt text](image-70.png)
+![alt text](2/image-70.png)
 
-![alt text](image-71.png)
+![alt text](2/image-71.png)
 
 **Завдання 4.2:** Реалізувати самоз'єднання (self-join) таблиці
 
@@ -293,7 +293,7 @@ ORDER BY e.employee_id;
 
 **Результат виконання:**
 
-![alt text](image-72.png)
+![alt text](2/image-72.png)
 
 
 **Завдання 4.3:** Створити запит з умовним з'єднанням (з додатковими умовами в ON)
@@ -318,9 +318,9 @@ ORDER BY delivered_revenue DESC, p.product_id;
 
 **Результат виконання:**
 
-![alt text](image-73.png)
+![alt text](2/image-73.png)
 
-![alt text](image-74.png)
+![alt text](2/image-74.png)
 
 #### 5. Віконні функції
 
@@ -340,9 +340,9 @@ ORDER BY unit_price DESC, product_id;
 
 **Результат виконання:**
 
-![alt text](image-75.png)
+![alt text](2/image-75.png)
 
-![alt text](image-76.png)
+![alt text](2/image-76.png)
 
 **Завдання 5.2:** Застосувати LAG(), LEAD() для порівняння з попередніми/наступними записами
 
@@ -369,7 +369,7 @@ ORDER BY month_start;
 
 **Результат виконання:**
 
-![alt text](image-77.png)
+![alt text](2/image-77.png)
 
 **Завдання 5.3:** Створити запити з PARTITION BY для аналізу в розрізах
 
@@ -393,9 +393,9 @@ ORDER BY c.category_name, rank_in_category;
 
 **Результат виконання:**
 
-![alt text](image-78.png)
+![alt text](2/image-78.png)
 
-![alt text](image-79.png)
+![alt text](2/image-79.png)
 
 **Висновок:** Виконані запити демонструють, як засоби стандартного SQL у PostgreSQL поєднують цілісність даних, групування й аналітичні обчислення для вирішення практичних бізнес-задач інтернет-магазину — від контролю залишків і формування замовлень до аналізу продажів, динаміки виторгу та ефективності роботи.
 
